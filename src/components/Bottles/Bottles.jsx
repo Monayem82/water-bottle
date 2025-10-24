@@ -16,8 +16,7 @@ const Bottles = ({BottlesPromise}) => {
             const savedCardFromLocal=[]
             for(const id of getBottleIds){
                 // console.log('bottle id from local storage',id);
-                const bottleFound=bottlesData.find(bottle=>bottle.id===id)
-                console.log('bottle found',bottleFound);
+                const bottleFound=bottlesData.find(bottle=>bottle.id===id);
                 if (bottleFound){
                     savedCardFromLocal.push(bottleFound);
                     // console.log('bottle found',bottleFound);
