@@ -19,4 +19,10 @@ const addItemToLocalStorage=(id)=>{
     saveCardToLocalStorage(addStoreCardData);
 }
 
-export {getCardFromLocalStorage,addItemToLocalStorage,saveCardToLocalStorage};
+const removeItemFromLocalStorage=(id)=>{
+    const storeCardData=getCardFromLocalStorage();
+    const removingLocalStorageData=storeCardData.filter(storedId=>storedId!==id);
+    saveCardToLocalStorage(removingLocalStorageData);
+}
+
+export {getCardFromLocalStorage,addItemToLocalStorage,saveCardToLocalStorage,removeItemFromLocalStorage};
